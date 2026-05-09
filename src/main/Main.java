@@ -12,6 +12,7 @@ import model.acciones.decoradores.BendecidoPorAtenea;
 import model.acciones.decoradores.BendecidoPorHermes;
 import model.acciones.decoradores.MalditoPorHades;
 import model.enemigos.Bestia;
+import model.enemigos.Enemigo;
 import model.enemigos.Guerrero;
 import model.enemigos.Hechicero;
 import model.estados.EstadoBendecido;
@@ -132,6 +133,14 @@ public class Main {
         bestia.restarVida(75);
         System.out.println("Bestia (vida baja) elige: "
                 + new EstrategiaSalvaje().decidirAccion(bestia, heroe).getDescripcion());
+
+        // Dia 6: Template Method
+        System.out.println();
+        System.out.println("--- DIA 6: TEMPLATE METHOD ---");
+        Enemigo enemigoTemplate = new FabricaOlimpo().crearHechicero();
+        Accion accionEnemigo = enemigoTemplate.decidirSiguienteAccion(heroe);
+        System.out.println("Accion decidida por " + enemigoTemplate.getNombre() + ": "
+                + accionEnemigo.getDescripcion() + " -> dano base " + accionEnemigo.getDaño());
 
         // Dia 8: Abstract Factory
         System.out.println();
