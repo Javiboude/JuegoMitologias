@@ -2,6 +2,7 @@ package model.acciones.decoradores;
 
 import model.acciones.Accion;
 
+// Este decorador mejora la accion cuando el atacante destaca por agilidad.
 public class BendecidoPorHermes extends AccionDecorator {
 
     private int agilidadDelAtacante;
@@ -13,6 +14,7 @@ public class BendecidoPorHermes extends AccionDecorator {
 
     @Override
     public int getDaño() {
+        // La idea es que un personaje agil saque mas partido a la misma accion.
         if (agilidadDelAtacante > 60) {
             return (int)(accionEnvuelta.getDaño() * 1.25);
         }

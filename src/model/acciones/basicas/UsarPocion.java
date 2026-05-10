@@ -2,7 +2,7 @@ package model.acciones.basicas;
 
 import model.acciones.Accion;
 
-//Clase usarPocion
+// Esta accion sirve para recuperar vida durante el combate.
 public class UsarPocion implements Accion {
 
     private static final int CURACION = 20;

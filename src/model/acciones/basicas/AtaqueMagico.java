@@ -2,7 +2,7 @@ package model.acciones.basicas;
 
 import model.acciones.Accion;
 
-//Clase ataque magico
+// Esta es la accion basica de ataque magico.
 public class AtaqueMagico implements Accion {
 
     @Override

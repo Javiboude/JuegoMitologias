@@ -2,18 +2,18 @@ package model.estados;
 
 import model.personaje.Personaje;
 
-// Patrón State - interfaz State
+// Esta interfaz representa cualquier estado en el que pueda estar un personaje.
 public interface EstadoPersonaje {
 
-    // Gestiona el daño recibido y las transiciones de estado
+    // No solo recibe el dano: aqui tambien pueden producirse cambios de estado.
     void recibirDaño(Personaje p, int cantidad);
 
-    // Efecto que se aplica al inicio de cada turno (veneno, bendición, etc.)
+    // Esto me permite aplicar efectos automaticos por turno.
     void efectoInicioTurno(Personaje p);
 
-    // Indica si el personaje puede atacar en este estado
+    // Algunos estados impiden atacar, asi que lo consulto desde aqui.
     boolean puedeAtacar();
 
-    // Nombre del estado para mostrarlo por consola
+    // Lo uso para mostrar por consola en que situacion esta el personaje.
     String getNombre();
 }

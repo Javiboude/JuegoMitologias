@@ -7,6 +7,7 @@ import model.enemigos.concretos.asgard.Berserker;
 import model.enemigos.concretos.asgard.Fenrir;
 import model.enemigos.concretos.asgard.Volva;
 
+// Esta fabrica crea la familia de enemigos de Asgard.
 public class FabricaAsgard implements FabricaPanteon {
 
     @Override

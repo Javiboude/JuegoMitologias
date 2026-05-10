@@ -4,7 +4,7 @@ import model.acciones.Accion;
 import model.acciones.basicas.AtaqueFisico;
 import model.estrategias.EstrategiaSalvaje;
 
-// Producto abstracto Bestia de cada panteon
+// Esta clase abstracta representa el arquetipo bestia en cualquier panteon.
 public abstract class Bestia extends Enemigo {
 
     protected Bestia(String nombre, String panteon, int vidaMax, int fuerza, int resistencia,

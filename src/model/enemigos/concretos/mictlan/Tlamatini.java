@@ -2,6 +2,7 @@ package model.enemigos.concretos.mictlan;
 
 import model.enemigos.Hechicero;
 
+// Este es el hechicero concreto del panteon de Mictlan.
 public class Tlamatini extends Hechicero {
 
     public Tlamatini() {

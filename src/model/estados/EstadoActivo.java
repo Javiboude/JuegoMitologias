@@ -2,13 +2,13 @@ package model.estados;
 
 import model.personaje.Personaje;
 
-// Patrón State - ConcreteState (estado normal del personaje)
+// Este es el estado normal del personaje, sin efectos especiales.
 public class EstadoActivo implements EstadoPersonaje {
 
     @Override
     public void recibirDaño(Personaje p, int cantidad) {
         p.restarVida(cantidad);
-        // Si la vida baja del 30%, transición automática a EstadoHerido
+        // Si la vida cae demasiado, el personaje pasa al estado herido.
         if (p.getVidaActual() < p.getVidaMax() * 0.3) {
             p.setEstado(new EstadoHerido());
             System.out.println(p.getNombre() + " está gravemente herido.");
@@ -17,7 +17,7 @@ public class EstadoActivo implements EstadoPersonaje {
 
     @Override
     public void efectoInicioTurno(Personaje p) {
-        // Sin efectos en estado normal
+        // En este estado no hay efectos automaticos al empezar el turno.
     }
 
     @Override

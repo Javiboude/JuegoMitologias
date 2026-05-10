@@ -2,7 +2,7 @@ package model.acciones.basicas;
 
 import model.acciones.Accion;
 
-//Clase ataque fisico
+// Esta es la accion basica de ataque fisico.
 public class AtaqueFisico implements Accion {
 
 	@Override

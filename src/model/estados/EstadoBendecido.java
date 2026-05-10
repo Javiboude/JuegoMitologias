@@ -2,7 +2,7 @@ package model.estados;
 
 import model.personaje.Personaje;
 
-// Patrón State - ConcreteState (bendición: recupera vida cada turno)
+// Este estado cura un poco de vida al inicio de cada turno.
 public class EstadoBendecido implements EstadoPersonaje {
 
     private static final int CURACION_POR_TURNO = 3;
@@ -26,6 +26,7 @@ public class EstadoBendecido implements EstadoPersonaje {
         p.sumarVida(CURACION_POR_TURNO);
         System.out.println(p.getNombre() + " recupera " + CURACION_POR_TURNO + " de vida por la bendición.");
         turnosRestantes--;
+        // La bendicion tambien dura pocos turnos para que no sea permanente.
         if (turnosRestantes <= 0) {
             p.setEstado(new EstadoActivo());
             System.out.println("La bendición de " + p.getNombre() + " ha terminado.");

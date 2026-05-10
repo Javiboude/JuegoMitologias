@@ -2,7 +2,7 @@ package model.acciones.basicas;
 
 import model.acciones.Accion;
 
-//Clase defender
+// Esta accion representa una defensa en lugar de un ataque.
 public class Defender implements Accion {
 
     @Override

@@ -7,6 +7,7 @@ import model.enemigos.concretos.mictlan.AguilaCaballero;
 import model.enemigos.concretos.mictlan.Ahuizotl;
 import model.enemigos.concretos.mictlan.Tlamatini;
 
+// Esta fabrica crea la familia de enemigos de Mictlan.
 public class FabricaMictlan implements FabricaPanteon {
 
     @Override

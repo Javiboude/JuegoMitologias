@@ -5,6 +5,8 @@ import model.personaje.Personaje;
 
 import java.util.Random;
 
+// Esta clase se encarga de calcular el dano final de cada ataque.
+// La dejo como Singleton para que todo el juego use siempre el mismo calculador.
 public class CalculadorDaño {
 
 	private static CalculadorDaño instancia;
@@ -30,6 +32,7 @@ public class CalculadorDaño {
 		int reduccion = defensor.getResistencia() / 10;
 		int variacion = rng.nextInt(5) - 2;
 
+		// Nunca bajo de 1 para evitar turnos donde un ataque no haga absolutamente nada.
 		int dañoFinal = Math.max(1, base + bonusFuerza - reduccion + variacion);
 
 		totalDañoInfligido += dañoFinal;

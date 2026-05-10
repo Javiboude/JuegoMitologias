@@ -7,6 +7,7 @@ import model.enemigos.concretos.olimpo.Hoplita;
 import model.enemigos.concretos.olimpo.Minotauro;
 import model.enemigos.concretos.olimpo.Oraculo;
 
+// Esta fabrica crea la familia de enemigos del Olimpo.
 public class FabricaOlimpo implements FabricaPanteon {
 
     @Override

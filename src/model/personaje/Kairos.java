@@ -1,6 +1,7 @@
 package model.personaje;
 
-//Clase kairos hereda de personaje
+// Kairos es el protagonista controlado por el jugador.
+// Hereda lo comun de Personaje y anade la puntuacion.
 public class Kairos extends Personaje {
     
 	private int puntos;

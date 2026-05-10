@@ -4,7 +4,7 @@ import model.acciones.Accion;
 import model.acciones.basicas.AtaqueFisico;
 import model.estrategias.EstrategiaBelica;
 
-// Producto abstracto Guerrero de cada panteon
+// Esta clase abstracta representa el arquetipo guerrero en cualquier panteon.
 public abstract class Guerrero extends Enemigo {
 
     protected Guerrero(String nombre, String panteon, int vidaMax, int fuerza, int resistencia,

@@ -2,6 +2,7 @@ package model.enemigos.concretos.olimpo;
 
 import model.enemigos.Guerrero;
 
+// Este es el guerrero concreto del panteon del Olimpo.
 public class Hoplita extends Guerrero {
 
     public Hoplita() {

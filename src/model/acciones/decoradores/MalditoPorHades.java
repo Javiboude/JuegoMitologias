@@ -2,6 +2,7 @@ package model.acciones.decoradores;
 
 import model.acciones.Accion;
 
+// Este decorador hace la accion mas peligrosa, pero tambien tiene coste propio.
 public class MalditoPorHades extends AccionDecorator {
 
     private static final int DANO_PROPIO = 5;

@@ -4,7 +4,7 @@ import model.acciones.Accion;
 import model.acciones.basicas.AtaqueMagico;
 import model.personaje.Personaje;
 
-// Patrón Strategy - ConcreteStrategy (usada por Hechiceros: siempre ataca con magia)
+// Esta estrategia encaja con enemigos centrados en ataques magicos.
 public class EstrategiaHeretica implements EstrategiaCombate {
 
     @Override

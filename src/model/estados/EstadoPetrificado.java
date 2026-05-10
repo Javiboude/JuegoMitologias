@@ -2,7 +2,7 @@ package model.estados;
 
 import model.personaje.Personaje;
 
-// Patrón State - ConcreteState (petrificado: no puede atacar durante 2 turnos)
+// Este estado bloquea el ataque durante un numero limitado de turnos.
 public class EstadoPetrificado implements EstadoPersonaje {
 
     private int turnosRestantes;
@@ -24,6 +24,7 @@ public class EstadoPetrificado implements EstadoPersonaje {
     public void efectoInicioTurno(Personaje p) {
         turnosRestantes--;
         System.out.println(p.getNombre() + " está petrificado. Turnos restantes: " + turnosRestantes);
+        // Cuando el contador llega a cero, recupera la movilidad.
         if (turnosRestantes <= 0) {
             p.setEstado(new EstadoActivo());
             System.out.println(p.getNombre() + " se ha liberado de la petrificación.");

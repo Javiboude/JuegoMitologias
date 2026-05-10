@@ -2,7 +2,7 @@ package model.estados;
 
 import model.personaje.Personaje;
 
-// Patrón State - ConcreteState (maldición: pierde vida cada turno)
+// Este estado quita vida automaticamente durante varios turnos.
 public class EstadoMaldito implements EstadoPersonaje {
 
     private static final int DANO_POR_TURNO = 5;
@@ -26,6 +26,7 @@ public class EstadoMaldito implements EstadoPersonaje {
         p.restarVida(DANO_POR_TURNO);
         System.out.println(p.getNombre() + " sufre " + DANO_POR_TURNO + " de daño por la maldición.");
         turnosRestantes--;
+        // La maldicion dura un numero limitado de turnos y luego desaparece.
         if (turnosRestantes <= 0) {
             p.setEstado(new EstadoActivo());
             System.out.println("La maldición de " + p.getNombre() + " se ha disipado.");

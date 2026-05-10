@@ -25,13 +25,8 @@ import model.personaje.Kairos;
 import model.personaje.Personaje;
 
 /**
- * Punto de entrada del juego.
- *
- * Dia 1: prueba del esqueleto basico.
- * Dia 2: prueba del Singleton CalculadorDano.
- *
- * En el Dia 9 se reescribira para delegar todo el arranque del juego
- * en GameController (patron Facade).
+ * Esta clase es el punto de entrada del proyecto.
+ * De momento la uso para ir probando por consola cada bloque importante del juego.
  */
 public class Main {
 

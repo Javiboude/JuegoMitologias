@@ -6,7 +6,7 @@ import model.acciones.basicas.Defender;
 import model.acciones.basicas.UsarPocion;
 import model.personaje.Personaje;
 
-// Patrón Strategy - ConcreteStrategy (usada por Bestias: decide según su vida actual)
+// Esta estrategia cambia segun la vida que le quede a la bestia.
 public class EstrategiaSalvaje implements EstrategiaCombate {
 
     @Override
@@ -14,13 +14,13 @@ public class EstrategiaSalvaje implements EstrategiaCombate {
         double vidaPorcentaje = (double) yo.getVidaActual() / yo.getVidaMax();
 
         if (vidaPorcentaje < 0.3) {
-            // Con poca vida, intenta curarse
+            // Si esta a punto de caer, intenta ganar tiempo curandose.
             return new UsarPocion();
         } else if (vidaPorcentaje < 0.5) {
-            // Con vida media, se defiende
+            // En una situacion intermedia prioriza aguantar el siguiente golpe.
             return new Defender();
         } else {
-            // Con vida alta, ataca
+            // Si va sobrado de vida, se comporta de forma agresiva.
             return new AtaqueFisico();
         }
     }

@@ -3,8 +3,8 @@ package model.personaje;
 import model.estados.EstadoActivo;
 import model.estados.EstadoPersonaje;
 
-// Clase base de la que heredan todos los personajes del juego
-// Patrón State - Context (delega el comportamiento en el estado actual)
+// Esta es la clase base de cualquier personaje del juego.
+// Aqui concentro los atributos comunes y la relacion con el patron State.
 public class Personaje {
 
     protected String nombre;
@@ -14,7 +14,7 @@ public class Personaje {
     protected int resistencia;
     protected int agilidad;
 
-    // Patrón State - referencia al estado actual
+    // Parte del comportamiento depende del estado actual para evitar llenar esta clase de ifs.
     private EstadoPersonaje estado;
 
     public Personaje(String nombre, int vidaMax, int fuerza, int resistencia, int agilidad) {

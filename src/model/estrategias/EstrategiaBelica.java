@@ -4,7 +4,7 @@ import model.acciones.Accion;
 import model.acciones.basicas.AtaqueFisico;
 import model.personaje.Personaje;
 
-// Patrón Strategy - ConcreteStrategy (usada por Guerreros: siempre ataca)
+// Esta estrategia representa un estilo directo y ofensivo.
 public class EstrategiaBelica implements EstrategiaCombate {
 
     @Override
